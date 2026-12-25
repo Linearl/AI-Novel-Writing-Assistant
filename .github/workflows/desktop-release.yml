@@ -275,8 +275,8 @@ jobs:
       DESKTOP_BUILD_RUN_ID: ${{ needs.build-source.outputs.id }}
       DESKTOP_BUILD_RUN_ATTEMPT: ${{ needs.build-source.outputs.attempt }}
       AI_NOVEL_RELEASE_CHANNEL: release
-      AI_NOVEL_GITHUB_OWNER: ExplosiveCoderflome
-      AI_NOVEL_GITHUB_REPO: AI-Novel-Writing-Assistant
+      AI_NOVEL_GITHUB_OWNER: ${{ github.repository_owner }}
+      AI_NOVEL_GITHUB_REPO: ${{ github.event.repository.name }}
       AI_NOVEL_STAGING_PERCENTAGE: ${{ vars.AI_NOVEL_STAGING_PERCENTAGE || '' }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
